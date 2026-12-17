@@ -136,7 +136,17 @@ def clear_all_filters():
 
 def apply_test_brief():
     st.session_state.applied_filters = dict(TEST_BRIEF)
-    sync_draft_from_applied()
+    st.session_state.draft_platforms = list(TEST_BRIEF["platforms"])
+    st.session_state.draft_media = list(TEST_BRIEF["media_types"])
+    st.session_state.draft_env = list(TEST_BRIEF["environments"])
+    st.session_state.draft_geo = TEST_BRIEF["geography_mode"]
+    st.session_state.draft_cat = list(TEST_BRIEF["categories"])
+    st.session_state.draft_lang = list(TEST_BRIEF["languages"])
+    st.session_state.draft_max_floor = int(TEST_BRIEF["max_floor_cpm"])
+    st.session_state.draft_aff = list(TEST_BRIEF["affinities"])
+    st.session_state.draft_gen = list(TEST_BRIEF["genders"])
+    st.session_state.draft_age = list(TEST_BRIEF["ages"])
+    st.session_state.draft_inc = list(TEST_BRIEF["incomes"])
 
 
 def compute_filtered_reach(prop: dict, flt: dict) -> int:
