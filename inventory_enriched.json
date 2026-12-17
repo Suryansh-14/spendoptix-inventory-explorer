@@ -1,0 +1,4828 @@
+[
+  {
+    "raw_property_name": "JioHotstar",
+    "canonical_name": "JioHotstar (OTT)",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 155,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 119,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 350000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 108150000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (30.9%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.4,
+        "users": 11900000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 4.6,
+        "users": 16100000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 4.4,
+        "users": 15400000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.7,
+        "users": 12950000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.2,
+        "users": 11200000
+      },
+      "Pune": {
+        "share_of_india_pct": 4.4,
+        "users": 15400000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.1,
+        "users": 14350000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.1,
+        "users": 10850000
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "App",
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Sports",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 58,
+        "Female": 38,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 203000000,
+      "Female": 133000000,
+      "Unknown": 14000000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 23,
+        "25-34": 36,
+        "35-44": 22,
+        "45-54": 12,
+        "55+": 7
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 15,
+        "Upper-Middle": 26,
+        "Middle": 32,
+        "Lower-Middle": 17,
+        "Value": 10
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Cricket fans",
+        "Movie buffs",
+        "Young professionals"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "cross_surface_brand_jiohotstar_ctv"
+    ]
+  },
+  {
+    "raw_property_name": "DramaBox - Stream Drama Shorts",
+    "canonical_name": "DramaBox - Stream Drama Shorts",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 155,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 121,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 7350000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 1918350,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (26.1%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.6,
+        "users": 264600
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.5,
+        "users": 257250
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.2,
+        "users": 235200
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.0,
+        "users": 220500
+      },
+      "Chennai": {
+        "share_of_india_pct": 2.9,
+        "users": 213150
+      },
+      "Pune": {
+        "share_of_india_pct": 3.4,
+        "users": 249900
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.0,
+        "users": 220500
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.5,
+        "users": 257250
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "App",
+        "OTT"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 47,
+        "Female": 49,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 3454500,
+      "Female": 3601500,
+      "Unknown": 294000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 32,
+        "25-34": 38,
+        "35-44": 17,
+        "45-54": 8,
+        "55+": 5
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 9,
+        "Upper-Middle": 19,
+        "Middle": 35,
+        "Lower-Middle": 23,
+        "Value": 14
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Short-drama bingers",
+        "Mobile video viewers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "short_form_drama_app"
+    ]
+  },
+  {
+    "raw_property_name": "Hindi News:Aaj Tak Live TV App",
+    "canonical_name": "Aaj Tak Live TV App",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 110,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 88,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 15000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 4170000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (27.8%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.2,
+        "users": 480000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 2.9,
+        "users": 435000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.0,
+        "users": 450000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.1,
+        "users": 615000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.9,
+        "users": 585000
+      },
+      "Pune": {
+        "share_of_india_pct": 3.0,
+        "users": 450000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.5,
+        "users": 675000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.2,
+        "users": 480000
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "App",
+        "OTT"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 59,
+        "Female": 37,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 8850000,
+      "Female": 5550000,
+      "Unknown": 600000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 17,
+        "25-34": 33,
+        "35-44": 24,
+        "45-54": 16,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 9,
+        "Upper-Middle": 20,
+        "Middle": 36,
+        "Lower-Middle": 22,
+        "Value": 13
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Current affairs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "duplicate_brand_aajtak_web"
+    ]
+  },
+  {
+    "raw_property_name": "ZEE5: Movies, TV Shows, Series",
+    "canonical_name": "ZEE5 (OTT)",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 180,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 137,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 79000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 23305000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (29.5%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 4.0,
+        "users": 3160000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.6,
+        "users": 2844000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.6,
+        "users": 2844000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.2,
+        "users": 2528000
+      },
+      "Chennai": {
+        "share_of_india_pct": 4.9,
+        "users": 3871000
+      },
+      "Pune": {
+        "share_of_india_pct": 3.4,
+        "users": 2686000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.5,
+        "users": 2765000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.3,
+        "users": 2607000
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "App",
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi",
+        "Gujarati",
+        "Punjabi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 50,
+        "Female": 46,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 39500000,
+      "Female": 36340000,
+      "Unknown": 3160000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 22,
+        "25-34": 35,
+        "35-44": 23,
+        "45-54": 12,
+        "55+": 8
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 13,
+        "Upper-Middle": 24,
+        "Middle": 35,
+        "Lower-Middle": 18,
+        "Value": 10
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Movie buffs",
+        "Drama & series viewers",
+        "Young parents"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "cross_surface_brand_zee5_ctv"
+    ]
+  },
+  {
+    "raw_property_name": "Viki: Asian Dramas & Movies",
+    "canonical_name": "Rakuten Viki",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 180,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 137,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 800000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 488000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (61.0%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 6.8,
+        "users": 54400
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 7.2,
+        "users": 57600
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 7.7,
+        "users": 61600
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 8.6,
+        "users": 68800
+      },
+      "Chennai": {
+        "share_of_india_pct": 7.5,
+        "users": 60000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.8,
+        "users": 62400
+      },
+      "Kolkata": {
+        "share_of_india_pct": 8.8,
+        "users": 70400
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 6.6,
+        "users": 52800
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "App",
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 33,
+        "Female": 63,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 264000,
+      "Female": 504000,
+      "Unknown": 32000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 34,
+        "25-34": 38,
+        "35-44": 17,
+        "45-54": 7,
+        "55+": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 22,
+        "Upper-Middle": 32,
+        "Middle": 27,
+        "Lower-Middle": 13,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "K-drama & Asian content fans",
+        "Subtitled series viewers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "global_niche_india_footprint"
+    ]
+  },
+  {
+    "raw_property_name": "JioTV+: LiveTV & OTTs",
+    "canonical_name": "JioTV+ (OTT)",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 155,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 121,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 18000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 5598000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (31.1%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.5,
+        "users": 630000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 4.3,
+        "users": 774000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.5,
+        "users": 630000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.1,
+        "users": 738000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.9,
+        "users": 702000
+      },
+      "Pune": {
+        "share_of_india_pct": 4.4,
+        "users": 792000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.2,
+        "users": 576000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 4.2,
+        "users": 756000
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "App"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi",
+        "Gujarati",
+        "Punjabi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 55,
+        "Female": 41,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 9900000,
+      "Female": 7380000,
+      "Unknown": 720000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 21,
+        "25-34": 32,
+        "35-44": 24,
+        "45-54": 14,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 14,
+        "Upper-Middle": 25,
+        "Middle": 33,
+        "Lower-Middle": 18,
+        "Value": 10
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Live TV viewers",
+        "Cricket fans",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "name_variant_and_cross_surface_jiotv"
+    ]
+  },
+  {
+    "raw_property_name": "Sun NXT - Live TV & Movies",
+    "canonical_name": "Sun NXT",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 245,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 186,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 12500000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 4350000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (34.8%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 4.6,
+        "users": 575000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 5.2,
+        "users": 650000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 4.3,
+        "users": 537500
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.3,
+        "users": 412500
+      },
+      "Chennai": {
+        "share_of_india_pct": 4.0,
+        "users": 500000
+      },
+      "Pune": {
+        "share_of_india_pct": 3.5,
+        "users": 437500
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.6,
+        "users": 575000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.3,
+        "users": 662500
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web",
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "App"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "Tamil Nadu, Telangana, Andhra Pradesh, Karnataka, Kerala",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Regional",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Tamil",
+        "Telugu",
+        "Malayalam",
+        "Kannada"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 49,
+        "Female": 47,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 6125000,
+      "Female": 5875000,
+      "Unknown": 500000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 20,
+        "25-34": 35,
+        "35-44": 23,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 15,
+        "Upper-Middle": 25,
+        "Middle": 34,
+        "Lower-Middle": 17,
+        "Value": 9
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Movie buffs",
+        "Regional cinema fans"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "Plex: Find Movies & TV Shows",
+    "canonical_name": "Plex",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 265,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 208,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 200000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 121400,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (60.7%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 6.4,
+        "users": 12800
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 9.2,
+        "users": 18400
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.2,
+        "users": 12400
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 6.7,
+        "users": 13400
+      },
+      "Chennai": {
+        "share_of_india_pct": 6.5,
+        "users": 13000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.8,
+        "users": 15600
+      },
+      "Kolkata": {
+        "share_of_india_pct": 9.8,
+        "users": 19600
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 8.1,
+        "users": 16200
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS",
+        "Web",
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "OTT",
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 56,
+        "Female": 40,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 112000,
+      "Female": 80000,
+      "Unknown": 8000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 24,
+        "25-34": 38,
+        "35-44": 23,
+        "45-54": 10,
+        "55+": 5
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 26,
+        "Upper-Middle": 32,
+        "Middle": 26,
+        "Lower-Middle": 10,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Movie buffs",
+        "Streaming & cord-cutters"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "global_platform_small_india_mau_high_cpm"
+    ]
+  },
+  {
+    "raw_property_name": "Soda Reels - Drama & show",
+    "canonical_name": "Soda Reels - Drama & show",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 110,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 86,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 150000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 40950,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (27.3%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.2,
+        "users": 4800
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 2.6,
+        "users": 3900
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 4.0,
+        "users": 6000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.7,
+        "users": 5550
+      },
+      "Chennai": {
+        "share_of_india_pct": 2.8,
+        "users": 4200
+      },
+      "Pune": {
+        "share_of_india_pct": 3.3,
+        "users": 4950
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.9,
+        "users": 5850
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.8,
+        "users": 5700
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "App",
+        "OTT"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 46,
+        "Female": 50,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 69000,
+      "Female": 75000,
+      "Unknown": 6000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 33,
+        "25-34": 37,
+        "35-44": 17,
+        "45-54": 8,
+        "55+": 5
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 9,
+        "Upper-Middle": 19,
+        "Middle": 35,
+        "Lower-Middle": 23,
+        "Value": 14
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Short-drama bingers",
+        "Mobile video viewers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "short_form_drama_app"
+    ]
+  },
+  {
+    "raw_property_name": "Fun Drama - Watch Short Dramas",
+    "canonical_name": "Fun Drama - Watch Short Dramas",
+    "raw_type": "OTT",
+    "cpm_inr": {
+      "value": 155,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 121,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 50000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 12850,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (25.7%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.9,
+        "users": 1950
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.1,
+        "users": 1550
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 2.6,
+        "users": 1300
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.5,
+        "users": 1750
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.5,
+        "users": 1750
+      },
+      "Pune": {
+        "share_of_india_pct": 3.2,
+        "users": 1600
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.4,
+        "users": 1700
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 2.5,
+        "users": 1250
+      }
+    },
+    "platform": {
+      "value": [
+        "Android",
+        "iOS"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "App",
+        "OTT"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='OTT' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 47,
+        "Female": 49,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 23500,
+      "Female": 24500,
+      "Unknown": 2000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 32,
+        "25-34": 37,
+        "35-44": 18,
+        "45-54": 8,
+        "55+": 5
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 9,
+        "Upper-Middle": 19,
+        "Middle": 35,
+        "Lower-Middle": 23,
+        "Value": 14
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Short-drama bingers",
+        "Mobile video viewers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "short_form_drama_app"
+    ]
+  },
+  {
+    "raw_property_name": "Coolita Channel",
+    "canonical_name": "Coolita Channel",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 205,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 159,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 2000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 1050000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (52.5%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 7.4,
+        "users": 148000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 6.0,
+        "users": 120000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 5.8,
+        "users": 116000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.0,
+        "users": 100000
+      },
+      "Chennai": {
+        "share_of_india_pct": 7.2,
+        "users": 144000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.2,
+        "users": 144000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 7.0,
+        "users": 140000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 6.9,
+        "users": 138000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 1080000,
+      "Female": 840000,
+      "Unknown": 80000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 31,
+        "35-44": 28,
+        "45-54": 16,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 32,
+        "Middle": 26,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "oem_stb_or_tv_browser_surface"
+    ]
+  },
+  {
+    "raw_property_name": "JioHotstar",
+    "canonical_name": "JioHotstar (CTV)",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 220,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 169,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 35000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 18270000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (52.2%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 5.8,
+        "users": 2030000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 7.7,
+        "users": 2695000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 7.4,
+        "users": 2590000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 6.3,
+        "users": 2205000
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.5,
+        "users": 1925000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.4,
+        "users": 2590000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 6.9,
+        "users": 2415000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.2,
+        "users": 1820000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 18900000,
+      "Female": 14700000,
+      "Unknown": 1400000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 33,
+        "35-44": 27,
+        "45-54": 16,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 26,
+        "Upper-Middle": 33,
+        "Middle": 24,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Cricket fans",
+        "Movie buffs",
+        "Young parents"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "cross_surface_brand_jiohotstar_ott"
+    ]
+  },
+  {
+    "raw_property_name": "Jiotv+",
+    "canonical_name": "JioTV+ (CTV)",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 165,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 126,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 18000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 8928000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (49.6%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 5.2,
+        "users": 936000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 5.2,
+        "users": 936000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 5.2,
+        "users": 936000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.8,
+        "users": 1044000
+      },
+      "Chennai": {
+        "share_of_india_pct": 7.2,
+        "users": 1296000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.4,
+        "users": 1332000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 5.6,
+        "users": 1008000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 8.0,
+        "users": 1440000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Kannada",
+        "Malayalam",
+        "Bengali",
+        "Marathi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 53,
+        "Female": 43,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 9540000,
+      "Female": 7740000,
+      "Unknown": 720000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 16,
+        "25-34": 31,
+        "35-44": 27,
+        "45-54": 16,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 21,
+        "Upper-Middle": 31,
+        "Middle": 28,
+        "Lower-Middle": 13,
+        "Value": 7
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Live TV viewers",
+        "Movie buffs",
+        "Young parents"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "casing_variant_and_cross_surface_jiotv"
+    ]
+  },
+  {
+    "raw_property_name": "Browser TV Web - BrowseHere",
+    "canonical_name": "Browser TV Web - BrowseHere",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 220,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 173,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 3000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 1629000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (54.3%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 5.5,
+        "users": 165000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 8.4,
+        "users": 252000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.9,
+        "users": 207000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 7.4,
+        "users": 222000
+      },
+      "Chennai": {
+        "share_of_india_pct": 7.1,
+        "users": 213000
+      },
+      "Pune": {
+        "share_of_india_pct": 5.6,
+        "users": 168000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 7.8,
+        "users": 234000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.6,
+        "users": 168000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 53,
+        "Female": 43,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 1590000,
+      "Female": 1290000,
+      "Unknown": 120000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 14,
+        "25-34": 32,
+        "35-44": 27,
+        "45-54": 17,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 32,
+        "Middle": 26,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "oem_stb_or_tv_browser_surface"
+    ]
+  },
+  {
+    "raw_property_name": "TCL CHANNEL",
+    "canonical_name": "TCL CHANNEL",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 220,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 170,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 3500000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 1928500,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (55.1%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 7.7,
+        "users": 269500
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 7.6,
+        "users": 266000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 5.7,
+        "users": 199500
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 6.7,
+        "users": 234500
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.9,
+        "users": 206500
+      },
+      "Pune": {
+        "share_of_india_pct": 6.6,
+        "users": 231000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 8.5,
+        "users": 297500
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 6.4,
+        "users": 224000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 52,
+        "Female": 44,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 1820000,
+      "Female": 1540000,
+      "Unknown": 140000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 14,
+        "25-34": 32,
+        "35-44": 27,
+        "45-54": 17,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 31,
+        "Middle": 27,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "oem_stb_or_tv_browser_surface"
+    ]
+  },
+  {
+    "raw_property_name": "Jio Setup Box",
+    "canonical_name": "Jio Setup Box",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 165,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 128,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 15000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 7815000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (52.1%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 6.2,
+        "users": 930000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 7.4,
+        "users": 1110000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.7,
+        "users": 1005000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.8,
+        "users": 720000
+      },
+      "Chennai": {
+        "share_of_india_pct": 7.2,
+        "users": 1080000
+      },
+      "Pune": {
+        "share_of_india_pct": 7.2,
+        "users": 1080000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 5.2,
+        "users": 780000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 7.4,
+        "users": 1110000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 52,
+        "Female": 44,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "gender_user_counts": {
+      "Male": 7800000,
+      "Female": 6600000,
+      "Unknown": 600000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 32,
+        "35-44": 27,
+        "45-54": 16,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Low"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 24,
+        "Upper-Middle": 33,
+        "Middle": 26,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "oem_stb_or_tv_browser_surface"
+    ]
+  },
+  {
+    "raw_property_name": "Xiaomi TV+: Watch Live TV",
+    "canonical_name": "Xiaomi TV+: Watch Live TV",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 245,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 196,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 5846400,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 3133671,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (53.6%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 7.7,
+        "users": 450173
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 7.2,
+        "users": 420941
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 7.3,
+        "users": 426787
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.4,
+        "users": 315706
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.9,
+        "users": 344938
+      },
+      "Pune": {
+        "share_of_india_pct": 8.0,
+        "users": 467712
+      },
+      "Kolkata": {
+        "share_of_india_pct": 5.1,
+        "users": 298166
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 7.0,
+        "users": 409248
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 52,
+        "Female": 44,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 3040128,
+      "Female": 2572416,
+      "Unknown": 233856
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 31,
+        "35-44": 26,
+        "45-54": 18,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 31,
+        "Middle": 27,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "SAMSUNG TV PLUS",
+    "canonical_name": "SAMSUNG TV PLUS",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 330,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 257,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 8000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 4344000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (54.3%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 7.1,
+        "users": 568000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 8.0,
+        "users": 640000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 7.1,
+        "users": 568000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 7.3,
+        "users": 584000
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.8,
+        "users": 464000
+      },
+      "Pune": {
+        "share_of_india_pct": 6.4,
+        "users": 512000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 5.5,
+        "users": 440000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 7.1,
+        "users": 568000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 53,
+        "Female": 43,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 4240000,
+      "Female": 3440000,
+      "Unknown": 320000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 30,
+        "35-44": 28,
+        "45-54": 17,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 32,
+        "Middle": 26,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "high_ctv_cpm_outlier_check"
+    ]
+  },
+  {
+    "raw_property_name": "ZEE5: Movies, TV Shows, Series",
+    "canonical_name": "ZEE5 (CTV)",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 235,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 179,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 7500000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 3832500,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (51.1%) applied to India MAU",
+      "confidence": "Low"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 7.0,
+        "users": 525000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 6.3,
+        "users": 472500
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.2,
+        "users": 465000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.5,
+        "users": 412500
+      },
+      "Chennai": {
+        "share_of_india_pct": 8.5,
+        "users": 637500
+      },
+      "Pune": {
+        "share_of_india_pct": 5.9,
+        "users": 442500
+      },
+      "Kolkata": {
+        "share_of_india_pct": 6.1,
+        "users": 457500
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.6,
+        "users": 420000
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English",
+        "Tamil",
+        "Telugu",
+        "Bengali",
+        "Marathi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 49,
+        "Female": 47,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 3675000,
+      "Female": 3525000,
+      "Unknown": 300000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 14,
+        "25-34": 32,
+        "35-44": 28,
+        "45-54": 16,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 24,
+        "Upper-Middle": 31,
+        "Middle": 27,
+        "Lower-Middle": 12,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Movie buffs",
+        "Young parents"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "cross_surface_brand_zee5_ott"
+    ]
+  },
+  {
+    "raw_property_name": "MovieArk: Stream Movies & Live",
+    "canonical_name": "MovieArk: Stream Movies & Live",
+    "raw_type": "CTV",
+    "cpm_inr": {
+      "value": 220,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 174,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 1245600,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 666397,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (53.5%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 8.5,
+        "users": 105876
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 5.8,
+        "users": 72245
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.3,
+        "users": 78473
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.7,
+        "users": 70999
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.8,
+        "users": 72245
+      },
+      "Pune": {
+        "share_of_india_pct": 7.7,
+        "users": 95911
+      },
+      "Kolkata": {
+        "share_of_india_pct": 6.6,
+        "users": 82210
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 7.1,
+        "users": 88438
+      }
+    },
+    "platform": {
+      "value": [
+        "CTV/Smart TV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "CTV"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='CTV' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Entertainment",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "Hindi",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 52,
+        "Female": 44,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 647712,
+      "Female": 548064,
+      "Unknown": 49824
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 15,
+        "25-34": 31,
+        "35-44": 27,
+        "45-54": 17,
+        "55+": 10
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 25,
+        "Upper-Middle": 31,
+        "Middle": 27,
+        "Lower-Middle": 11,
+        "Value": 6
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Smart TV households",
+        "Movie buffs"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "moneycontrol.com",
+    "canonical_name": "moneycontrol.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 85,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 66,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 44860000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 20142140,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (44.9%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 5.2,
+        "users": 2332720
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 6.2,
+        "users": 2781320
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 6.4,
+        "users": 2871040
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.6,
+        "users": 2512160
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.5,
+        "users": 2467300
+      },
+      "Pune": {
+        "share_of_india_pct": 6.3,
+        "users": 2826180
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.7,
+        "users": 2108420
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.0,
+        "users": 2243000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Finance",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 24224400,
+      "Female": 18841200,
+      "Unknown": 1794400
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 21,
+        "25-34": 35,
+        "35-44": 22,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 27,
+        "Upper-Middle": 33,
+        "Middle": 24,
+        "Lower-Middle": 11,
+        "Value": 5
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Investors & traders",
+        "Business professionals",
+        "Auto intenders"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "newsbytesapp.com",
+    "canonical_name": "newsbytesapp.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 80,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 63,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 15000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 6195000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (41.3%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 4.5,
+        "users": 675000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 5.0,
+        "users": 750000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 5.2,
+        "users": 780000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 5.4,
+        "users": 810000
+      },
+      "Chennai": {
+        "share_of_india_pct": 5.4,
+        "users": 810000
+      },
+      "Pune": {
+        "share_of_india_pct": 4.9,
+        "users": 735000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.9,
+        "users": 735000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 6.0,
+        "users": 900000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "Medium"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 8100000,
+      "Female": 6300000,
+      "Unknown": 600000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 22,
+        "25-34": 33,
+        "35-44": 23,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 22,
+        "Middle": 35,
+        "Lower-Middle": 19,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Quick-news readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "cricbuzz.com",
+    "canonical_name": "cricbuzz.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 53,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 60000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 21660000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (36.1%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 4.3,
+        "users": 2580000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 4.6,
+        "users": 2760000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.5,
+        "users": 2100000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.1,
+        "users": 2460000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.6,
+        "users": 2160000
+      },
+      "Pune": {
+        "share_of_india_pct": 5.6,
+        "users": 3360000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 5.0,
+        "users": 3000000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 5.4,
+        "users": 3240000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display",
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Sports",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 68,
+        "Female": 28,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 40800000,
+      "Female": 16800000,
+      "Unknown": 2400000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 21,
+        "25-34": 34,
+        "35-44": 23,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 22,
+        "Middle": 33,
+        "Lower-Middle": 20,
+        "Value": 13
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Cricket fans",
+        "Sports followers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "navbharattimes.indiatimes.com",
+    "canonical_name": "navbharattimes.indiatimes.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 40000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 9960000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (24.9%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.4,
+        "users": 1360000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.8,
+        "users": 1520000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.7,
+        "users": 1480000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.0,
+        "users": 1200000
+      },
+      "Chennai": {
+        "share_of_india_pct": 2.9,
+        "users": 1160000
+      },
+      "Pune": {
+        "share_of_india_pct": 2.8,
+        "users": 1120000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 2.7,
+        "users": 1080000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 2.6,
+        "users": 1040000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 53,
+        "Female": 43,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 21200000,
+      "Female": 17200000,
+      "Unknown": 1600000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 22,
+        "25-34": 33,
+        "35-44": 23,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 11,
+        "Upper-Middle": 23,
+        "Middle": 34,
+        "Lower-Middle": 20,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Regional & Hindi readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "learncbse.in",
+    "canonical_name": "learncbse.in",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 10000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 2680000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (26.8%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.2,
+        "users": 320000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 2.8,
+        "users": 280000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.0,
+        "users": 300000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.5,
+        "users": 450000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.0,
+        "users": 300000
+      },
+      "Pune": {
+        "share_of_india_pct": 4.4,
+        "users": 440000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 2.9,
+        "users": 290000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.0,
+        "users": 300000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "Education",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "Medium"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 55,
+        "Female": 41,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 5500000,
+      "Female": 4100000,
+      "Unknown": 400000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 41,
+        "25-34": 23,
+        "35-44": 20,
+        "45-54": 10,
+        "55+": 6
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 21,
+        "Middle": 35,
+        "Lower-Middle": 20,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "Students & exam prep",
+        "Young parents"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "hindustantimes.com",
+    "canonical_name": "hindustantimes.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 60000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 21900000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (36.5%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 5.1,
+        "users": 3060000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 5.3,
+        "users": 3180000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 4.2,
+        "users": 2520000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.8,
+        "users": 2280000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.8,
+        "users": 2280000
+      },
+      "Pune": {
+        "share_of_india_pct": 5.0,
+        "users": 3000000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 4.5,
+        "users": 2700000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 4.8,
+        "users": 2880000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display",
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "English",
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 32400000,
+      "Female": 25200000,
+      "Unknown": 2400000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 21,
+        "25-34": 35,
+        "35-44": 22,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 23,
+        "Middle": 34,
+        "Lower-Middle": 19,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Urban professionals"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "livehindustan.com",
+    "canonical_name": "livehindustan.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 45000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 12195000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (27.1%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.4,
+        "users": 1530000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.7,
+        "users": 1665000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.7,
+        "users": 1665000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.8,
+        "users": 1710000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.3,
+        "users": 1485000
+      },
+      "Pune": {
+        "share_of_india_pct": 2.9,
+        "users": 1305000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.9,
+        "users": 1755000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 2.4,
+        "users": 1080000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 24300000,
+      "Female": 18900000,
+      "Unknown": 1800000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 22,
+        "25-34": 34,
+        "35-44": 22,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 22,
+        "Middle": 33,
+        "Lower-Middle": 20,
+        "Value": 13
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Regional & Hindi readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "jagran.com",
+    "canonical_name": "jagran.com",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 50000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 12850000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (25.7%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.0,
+        "users": 1500000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.3,
+        "users": 1650000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 2.6,
+        "users": 1300000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.5,
+        "users": 1750000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.4,
+        "users": 1700000
+      },
+      "Pune": {
+        "share_of_india_pct": 3.3,
+        "users": 1650000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.4,
+        "users": 1700000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.2,
+        "users": 1600000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 53,
+        "Female": 43,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 26500000,
+      "Female": 21500000,
+      "Unknown": 2000000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 21,
+        "25-34": 34,
+        "35-44": 23,
+        "45-54": 13,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 23,
+        "Middle": 33,
+        "Lower-Middle": 20,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Regional & Hindi readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "eenadu.net",
+    "canonical_name": "eenadu.net",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 53,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 20000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 4920000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (24.6%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 2.6,
+        "users": 520000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 2.4,
+        "users": 480000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 3.3,
+        "users": 660000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 3.5,
+        "users": 700000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.4,
+        "users": 680000
+      },
+      "Pune": {
+        "share_of_india_pct": 3.6,
+        "users": 720000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.1,
+        "users": 620000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 2.7,
+        "users": 540000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "Andhra Pradesh, Telangana",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Telugu",
+        "English"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 54,
+        "Female": 42,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 10800000,
+      "Female": 8400000,
+      "Unknown": 800000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 22,
+        "25-34": 35,
+        "35-44": 22,
+        "45-54": 12,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 12,
+        "Upper-Middle": 22,
+        "Middle": 34,
+        "Lower-Middle": 20,
+        "Value": 12
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Telugu readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": []
+  },
+  {
+    "raw_property_name": "aajtak.in",
+    "canonical_name": "Aaj Tak Web (aajtak.in)",
+    "raw_type": "Web",
+    "cpm_inr": {
+      "value": 70,
+      "source_type": "Known",
+      "method": "Input CSV cpm_inr",
+      "confidence": "High"
+    },
+    "floor_cpm_inr": {
+      "value": 54,
+      "source_type": "Estimated",
+      "method": "Deterministic floor rule (78% of CPM, capped <= CPM)",
+      "confidence": "Medium"
+    },
+    "monthly_users_india": {
+      "value": 70000000,
+      "source_type": "Known",
+      "method": "Input CSV monthly_users (cleaned integer)",
+      "confidence": "High"
+    },
+    "top8_metro_users": {
+      "value": 21350000,
+      "source_type": "Estimated",
+      "method": "Top-8 metro share (30.5%) applied to India MAU",
+      "confidence": "Medium"
+    },
+    "metro_breakdown": {
+      "Mumbai": {
+        "share_of_india_pct": 3.8,
+        "users": 2660000
+      },
+      "Delhi NCR": {
+        "share_of_india_pct": 3.5,
+        "users": 2450000
+      },
+      "Bengaluru": {
+        "share_of_india_pct": 4.2,
+        "users": 2940000
+      },
+      "Hyderabad": {
+        "share_of_india_pct": 4.6,
+        "users": 3220000
+      },
+      "Chennai": {
+        "share_of_india_pct": 3.8,
+        "users": 2660000
+      },
+      "Pune": {
+        "share_of_india_pct": 4.3,
+        "users": 3010000
+      },
+      "Kolkata": {
+        "share_of_india_pct": 3.1,
+        "users": 2170000
+      },
+      "Ahmedabad": {
+        "share_of_india_pct": 3.2,
+        "users": 2240000
+      }
+    },
+    "platform": {
+      "value": [
+        "Web"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and property profile",
+      "confidence": "High"
+    },
+    "media_type": {
+      "value": [
+        "Display",
+        "Video"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and content format",
+      "confidence": "High"
+    },
+    "environment": {
+      "value": [
+        "Web/mWeb"
+      ],
+      "source_type": "Estimated",
+      "method": "Mapped from type='Web' and delivery surface",
+      "confidence": "High"
+    },
+    "geography": {
+      "value": "National",
+      "source_type": "Estimated",
+      "method": "Publisher & regional footprint heuristic",
+      "confidence": "Medium"
+    },
+    "content_category": {
+      "value": "News",
+      "source_type": "Estimated",
+      "method": "Brand/domain/app category rule",
+      "confidence": "High"
+    },
+    "languages": {
+      "value": [
+        "Hindi"
+      ],
+      "source_type": "Estimated",
+      "method": "Supported content/interface languages lookup",
+      "confidence": "High"
+    },
+    "gender_split_pct": {
+      "value": {
+        "Male": 58,
+        "Female": 38,
+        "Unknown": 4
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform prior + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "gender_user_counts": {
+      "Male": 40600000,
+      "Female": 26600000,
+      "Unknown": 2800000
+    },
+    "age_bands_pct": {
+      "value": {
+        "18-24": 20,
+        "25-34": 32,
+        "35-44": 24,
+        "45-54": 15,
+        "55+": 9
+      },
+      "source_type": "Estimated",
+      "method": "Category/platform age curve + deterministic per-property adjustment",
+      "confidence": "Medium"
+    },
+    "household_income_pct": {
+      "value": {
+        "Premium": 9,
+        "Upper-Middle": 19,
+        "Middle": 34,
+        "Lower-Middle": 24,
+        "Value": 14
+      },
+      "source_type": "Estimated",
+      "method": "Platform/metro/category income prior + deterministic adjustment",
+      "confidence": "Low"
+    },
+    "affinities": {
+      "value": [
+        "News & politics",
+        "Mobile news readers"
+      ],
+      "source_type": "Estimated",
+      "method": "Derived from category, format, and audience profile",
+      "confidence": "Medium"
+    },
+    "quality_flags": [
+      "duplicate_brand_aajtak_app"
+    ]
+  }
+]
